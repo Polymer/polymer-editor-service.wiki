@@ -28,7 +28,7 @@ Then, select the `LSP` package.
 
 In sublime text, press Ctrl-Shift-P (Cmd-Shift-P on Mac) and select `Preferences: LSP Settings`
 
-Add a polymer-ide entry to the clients section like so. This is a complete example of what your LSP Settings might look like:
+Add a polymer-ide entry to the clients section like so. This is a complete example of what your LSP Settings might look like. You'll have to fill in the command with the path to the polymer-editor-service binary on your system:
 
 ```json
 {
