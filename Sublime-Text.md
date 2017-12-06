@@ -58,3 +58,8 @@ Add a polymer-ide entry to the clients section like so. This is a complete examp
 #### Restart Sublime Text
 
 Open a polymer project directory in sublime. Add a typo an HTML Import, and you should get a diagnostic describing the error.
+
+
+#### Don't forget to keep polymer-editor-service up to date!
+
+Run `npm install -g polymer-editor-service` periodically to get the latest features!
