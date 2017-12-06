@@ -37,7 +37,12 @@ Add a polymer-ide entry to the clients section like so. This is a complete examp
         "source.js",
         "source.css"
       ],
-      "syntaxes": [],
+      "syntaxes": [
+        "Packages/HTML/HTML.sublime-syntax",
+        "Packages/CSS/CSS.sublime-syntax",
+        "Packages/JavaScript/JavaScript.sublime-syntax",
+        "Packages/JavaScript/JSON.sublime-syntax"
+      ],
       "languageId": "polymer",
       "settings": {
         "polymer-ide": {
