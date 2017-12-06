@@ -28,9 +28,10 @@ Add a polymer-ide entry to the clients section like so. This is a complete examp
   "clients": {
     "polymer-ide": {
       "command": [
-        "/Users/rictic/.nvm/versions/node/v8.4.0/bin/polymer-editor-service"
+        "polymer-editor-service"
       ],
       "scopes": [
+        "text.html.basic",
         "text.html",
         "source.html",
         "source.js",
@@ -40,7 +41,7 @@ Add a polymer-ide entry to the clients section like so. This is a complete examp
       "languageId": "polymer",
       "settings": {
         "polymer-ide": {
-          "analyzeWholePackage": false,
+          "analyzeWholePackage": true,
           "fixOnSave": false
         }
       }
