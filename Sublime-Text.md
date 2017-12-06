@@ -11,13 +11,6 @@ Sublime Text is supported via the [LSP package](https://github.com/tomv564/LSP).
 $ npm install -g polymer-editor-service
 ```
 
-Note down the path to the `polymer-editor-service` binary
-
-```
-$ which polymer-editor-service
-/Users/rictic/.nvm/versions/node/v8.4.0/bin/polymer-editor-service
-```
-
 #### Install the LSP Package
 
 In sublime text, press Ctrl-Shift-P (Cmd-Shift-P on Mac) and select `Package Control: Install Package`.
@@ -34,10 +27,17 @@ Add a polymer-ide entry to the clients section like so. This is a complete examp
 {
   "clients": {
     "polymer-ide": {
-      "command": ["PASTE THE PATH TO polymer-editor-service HERE"],
-      "scopes": ["text.html", "source.html", "source.js", "source.css"],
+      "command": [
+        "/Users/rictic/.nvm/versions/node/v8.4.0/bin/polymer-editor-service"
+      ],
+      "scopes": [
+        "text.html",
+        "source.html",
+        "source.js",
+        "source.css"
+      ],
       "syntaxes": [],
-      "languageId": "polymer-ide",
+      "languageId": "polymer",
       "settings": {
         "polymer-ide": {
           "analyzeWholePackage": false,
